@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899973691752",
+    "project_id": "mesandger-live",
+    "storage_bucket": "mesandger-live.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899973691752:android:29111050e774d54afdbedd",
+        "android_client_info": {
+          "package_name": "com.example.live1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiX6zyJF2HhKvqK07zIgODQ6CcrvOcimY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
